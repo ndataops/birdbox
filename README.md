@@ -43,11 +43,11 @@ Everything (the sensor syncs, the Databricks refresh, the dashboard rebuild, eve
 <!-- STATS:START -->
 ## Live stats
 
-- **Detections:** 16,550
+- **Detections:** 16,566
 - **Species identified:** 149
-- **Latest detection:** 2026-11-30 08:32 CT
-- **Telemetry readings:** 23,865
-- **Last updated:** 2026-11-30 14:55 UTC (auto-generated every 3 hours from Databricks)
+- **Latest detection:** 2026-11-30 10:32 CT
+- **Telemetry readings:** 23,901
+- **Last updated:** 2026-11-30 17:55 UTC (auto-generated every 3 hours from Databricks)
 <!-- STATS:END -->
 
 ### Architecture
