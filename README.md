@@ -46,8 +46,8 @@ Everything (the sensor syncs, the Databricks refresh, the dashboard rebuild, eve
 - **Detections:** 17,370
 - **Species identified:** 150
 - **Latest detection:** 2026-12-10 17:09 CT
-- **Telemetry readings:** 26,409
-- **Last updated:** 2026-12-10 23:30 UTC (auto-generated every 3 hours from Databricks)
+- **Telemetry readings:** 26,415
+- **Last updated:** 2026-12-11 00:00 UTC (auto-generated every 3 hours from Databricks)
 <!-- STATS:END -->
 
 ### Architecture
